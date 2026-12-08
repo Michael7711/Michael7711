@@ -15,8 +15,8 @@ Software Engineering student at Queen's University Belfast. I work on Linux infr
 
 ## Selected work
 
-**[CIUK 2026 · HPC benchmarking](https://github.com/Michael7711/ciuk-2026-hpcg)**  
-HPCG benchmarking and Slurm automation. A validated four-node experiment reached 533.317 GFLOP/s with 98.69% weak scaling efficiency.
+**[CIUK 2026 · HPC benchmarking](https://github.com/Michael7711/ciuk-2026-hpcg-evidence)**  
+HPCG scaling results and reproducible energy analysis. A validated four-node experiment reached 533.317 GFLOP/s with 98.69% weak-scaling efficiency.
 
 **[Plausible Lives · QLab](https://github.com/Michael7711/plausible-lives)**  
 Exploratory research into AI assisted modelling of human choices and structured constraints.
