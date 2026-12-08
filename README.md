@@ -4,7 +4,14 @@ Software Engineering student at Queen's University Belfast. I work on Linux infr
 
 [Portfolio](https://michael7711.github.io/) · [LinkedIn](https://www.linkedin.com/in/michael-cheung-5a99722b3)
 
-**GitHub activity:** 383 contributions in the preceding year, as of 8 December 2026. [Contribution history](https://github.com/Michael7711#year-list-container).
+<a href="https://github.com/Michael7711#year-list-container">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:acd2a9/Michael7711">
+    <img src="https://ghchart.xqsit94.in/light:285640/Michael7711" alt="GitHub contribution calendar for Michael7711" width="680">
+  </picture>
+</a>
+
+[Contribution history](https://github.com/Michael7711#year-list-container)
 
 ## Selected work
 
