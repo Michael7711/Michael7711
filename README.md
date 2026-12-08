@@ -6,8 +6,8 @@ Software Engineering student at Queen's University Belfast. I work on Linux infr
 
 <a href="https://github.com/Michael7711#year-list-container">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.xqsit94.in/dark:acd2a9/Michael7711">
-    <img src="https://ghchart.xqsit94.in/light:285640/Michael7711" alt="GitHub contribution calendar for Michael7711" width="680">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+    <img src="assets/contributions-light.svg" alt="GitHub contribution calendar for Michael7711" width="680">
   </picture>
 </a>
 
