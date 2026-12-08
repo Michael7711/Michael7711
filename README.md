@@ -27,7 +27,14 @@ Linux virtualisation, GPU passthrough, ZFS storage and infrastructure automation
 **[Development environment](https://github.com/Michael7711/dotfiles-public)**  
 Reusable Zsh, tmux and Git configuration for macOS and Linux, managed with chezmoi.
 
+**[Ansible for Linux](https://github.com/Michael7711/ansible-public)**  
+Reusable Linux provisioning roles and preview-first configuration deployment, with integrity checks, drift detection and idempotency tests.
+
 ## Beyond the projects
 
 - Joint first place in the Alces MIST Challenge at CIUK 2026, with Team Absolute Zero.
 - Software Engineering student representative at Queen's University Belfast.
+
+## Licence
+
+Original automation code and reusable README structure are available under the [MIT licence](LICENSE). Personal identity, branding, contribution data and third-party material are not licensed by this notice.
