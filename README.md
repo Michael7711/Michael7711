@@ -14,11 +14,11 @@ HPCG benchmarking and Slurm automation. A validated four-node experiment reached
 **[Plausible Lives · QLab](https://github.com/Michael7711/plausible-lives)**  
 Exploratory research into AI assisted modelling of human choices and structured constraints.
 
-**Personal homelab**  
-Linux virtualisation, containers, ZFS storage and infrastructure automation. A public architecture overview is in preparation.
+**[Personal homelab](https://github.com/Michael7711/homelab-portfolio)**  
+Linux virtualisation, GPU passthrough, ZFS storage and infrastructure automation. Hardware diagrams and selected recovery case studies.
 
-**Development environment**  
-Shared macOS and Linux shell configuration managed with chezmoi. A curated public version is in preparation.
+**[Development environment](https://github.com/Michael7711/dotfiles-public)**  
+Reusable Zsh, tmux and Git configuration for macOS and Linux, managed with chezmoi.
 
 ## Beyond the projects
 
