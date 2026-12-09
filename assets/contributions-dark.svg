@@ -387,6 +387,7 @@
 <rect x="676" y="0" width="10" height="10" rx="2" fill="#507c56"/>
 <rect x="676" y="13" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="676" y="26" width="10" height="10" rx="2" fill="#acd2a9"/>
+<rect x="676" y="39" width="10" height="10" rx="2" fill="#385843"/>
 <g clip-path="url(#grid)">
 <g class="name" fill="#eeeede" stroke="#191e1b" stroke-width="1.2">
 <rect x="0" y="13" width="10" height="10" rx="2"/>
