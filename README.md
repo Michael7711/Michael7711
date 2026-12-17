@@ -24,6 +24,9 @@ Exploratory research into AI assisted modelling of human choices and structured 
 **[Personal homelab](https://github.com/Michael7711/homelab-portfolio)**  
 Linux virtualisation, GPU passthrough, ZFS storage and infrastructure automation. Hardware diagrams and selected recovery case studies.
 
+**[Minecraft platform](https://github.com/Michael7711/minecraft-platform)**  
+A self-hosted game network for friends that updates itself, sleeps when idle and fails safely. Design decisions, outage lessons and tested example code.
+
 **[Development environment](https://github.com/Michael7711/dotfiles-public)**  
 Reusable Zsh, tmux and Git configuration for macOS and Linux, managed with chezmoi.
 
@@ -32,7 +35,7 @@ Reusable Linux provisioning roles and preview-first configuration deployment, wi
 
 ## Beyond the projects
 
-- Joint first place in the Alces MIST Challenge at CIUK 2026, with Team Absolute Zero.
+- Fourth of eight finalist teams at the CIUK 2026 Student Cluster Challenge, and joint first place in the Alces MIST Challenge (94/100), with Team Absolute Zero.
 - Software Engineering student representative at Queen's University Belfast.
 
 ## Licence
