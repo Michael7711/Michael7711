@@ -342,7 +342,7 @@
 <rect x="585" y="78" width="10" height="10" rx="2" fill="#385843"/>
 <text x="598" y="-10" font-family="system-ui,sans-serif" font-size="10" fill="#eeeede">Nov</text>
 <rect x="598" y="0" width="10" height="10" rx="2" fill="#26312b"/>
-<rect x="598" y="13" width="10" height="10" rx="2" fill="#507c56"/>
+<rect x="598" y="13" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="598" y="26" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="598" y="39" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="598" y="52" width="10" height="10" rx="2" fill="#385843"/>
@@ -352,22 +352,22 @@
 <rect x="611" y="13" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="611" y="26" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="611" y="39" width="10" height="10" rx="2" fill="#26312b"/>
-<rect x="611" y="52" width="10" height="10" rx="2" fill="#507c56"/>
+<rect x="611" y="52" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="611" y="65" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="611" y="78" width="10" height="10" rx="2" fill="#507c56"/>
 <rect x="624" y="0" width="10" height="10" rx="2" fill="#26312b"/>
 <rect x="624" y="13" width="10" height="10" rx="2" fill="#385843"/>
-<rect x="624" y="26" width="10" height="10" rx="2" fill="#507c56"/>
-<rect x="624" y="39" width="10" height="10" rx="2" fill="#79a87a"/>
-<rect x="624" y="52" width="10" height="10" rx="2" fill="#507c56"/>
-<rect x="624" y="65" width="10" height="10" rx="2" fill="#507c56"/>
-<rect x="624" y="78" width="10" height="10" rx="2" fill="#507c56"/>
+<rect x="624" y="26" width="10" height="10" rx="2" fill="#385843"/>
+<rect x="624" y="39" width="10" height="10" rx="2" fill="#507c56"/>
+<rect x="624" y="52" width="10" height="10" rx="2" fill="#385843"/>
+<rect x="624" y="65" width="10" height="10" rx="2" fill="#385843"/>
+<rect x="624" y="78" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="637" y="0" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="637" y="13" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="637" y="26" width="10" height="10" rx="2" fill="#507c56"/>
-<rect x="637" y="39" width="10" height="10" rx="2" fill="#79a87a"/>
+<rect x="637" y="39" width="10" height="10" rx="2" fill="#507c56"/>
 <rect x="637" y="52" width="10" height="10" rx="2" fill="#385843"/>
-<rect x="637" y="65" width="10" height="10" rx="2" fill="#507c56"/>
+<rect x="637" y="65" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="637" y="78" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="650" y="0" width="10" height="10" rx="2" fill="#385843"/>
 <rect x="650" y="13" width="10" height="10" rx="2" fill="#385843"/>
@@ -387,7 +387,8 @@
 <rect x="676" y="0" width="10" height="10" rx="2" fill="#79a87a"/>
 <rect x="676" y="13" width="10" height="10" rx="2" fill="#507c56"/>
 <rect x="676" y="26" width="10" height="10" rx="2" fill="#385843"/>
-<rect x="676" y="39" width="10" height="10" rx="2" fill="#385843"/>
+<rect x="676" y="39" width="10" height="10" rx="2" fill="#acd2a9"/>
+<rect x="676" y="52" width="10" height="10" rx="2" fill="#385843"/>
 <g clip-path="url(#grid)">
 <g class="name" fill="#eeeede" stroke="#191e1b" stroke-width="1.2">
 <rect x="0" y="13" width="10" height="10" rx="2"/>
